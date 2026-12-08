@@ -20,7 +20,7 @@ export function VolumeChart() {
 
   return (
     <>
-      <div role="group" aria-label={t("viewBy")} className="grid grid-cols-2 gap-1 rounded bg-white p-1">
+      <div role="group" aria-label={t("viewBy")} className="grid grid-cols-2 gap-1 rounded bg-white p-1 lg:col-span-2 lg:w-[280px]">
         {(["week", "month"] as const).map((m) => (
           <button
             key={m}
@@ -34,7 +34,7 @@ export function VolumeChart() {
         ))}
       </div>
 
-      <section className="flex flex-col gap-3 rounded bg-white p-4">
+      <section className="flex flex-col gap-3 rounded bg-white p-4 lg:col-span-2 lg:p-6">
         <div className="flex items-baseline justify-between text-xs">
           <h2 className="font-bold uppercase">{t(isWeek ? "kmPerWeek" : "kmPerMonth")}</h2>
           <span className="text-muted">{t(isWeek ? "totalWeeks" : "totalMonths", { km: formatKm(total), count: bars.length })}</span>

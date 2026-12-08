@@ -8,8 +8,8 @@ export default function LoginPage() {
   const t = useTranslations("login");
   const tc = useTranslations("common");
   return (
-    <main className="flex h-dvh flex-col gap-2.5 p-4">
-      <div className="flex items-center justify-between rounded bg-white p-4">
+    <main className="flex h-dvh flex-col gap-2.5 p-4 lg:grid lg:h-[calc(100dvh-2rem)] lg:grid-cols-2 lg:grid-rows-[auto_1fr] lg:p-0">
+      <div className="flex items-center justify-between rounded bg-white p-4 lg:col-start-2">
         <div className="flex items-center gap-2.5">
           <Logo size={26} />
           <span className="font-pixel text-xl font-bold">{tc("brand")}</span>
@@ -17,7 +17,7 @@ export default function LoginPage() {
         <span className="text-[11px] text-muted">{tc("version")}</span>
       </div>
 
-      <div className="relative flex flex-1 flex-col justify-between overflow-hidden rounded bg-white p-5">
+      <div className="relative flex flex-1 flex-col justify-between overflow-hidden rounded bg-white p-5 lg:col-start-1 lg:row-span-2 lg:row-start-1 lg:p-10">
         <svg className="absolute inset-0 h-full w-full" viewBox="0 0 360 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
           <g fill="none" className="stroke-aqua" strokeWidth="1.2">
             <path d="M200 140c0-40 30-70 70-66s60 30 52 64-40 56-74 50-48-20-48-48z" />
@@ -45,7 +45,8 @@ export default function LoginPage() {
         </div>
       </div>
 
-      <div className="flex flex-col gap-3 rounded bg-white p-4">
+      <div className="flex flex-col gap-3 rounded bg-white p-4 lg:col-start-2 lg:mx-auto lg:w-full lg:max-w-[480px] lg:gap-5 lg:self-center lg:p-10">
+        <h1 className="hidden text-xl font-bold lg:block">{t("title")}</h1>
         <ArrowButton href="/">{t("google")}</ArrowButton>
         <p className="text-[11px] leading-normal text-muted">{t("allowedOnly")}</p>
       </div>

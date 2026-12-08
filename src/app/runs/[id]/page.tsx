@@ -28,12 +28,12 @@ export default async function RunDetailPage({ params }: PageProps<"/runs/[id]">)
 
   return (
     <>
-      <main className="flex flex-col gap-2 px-4 pt-3 pb-25">
-        <header className="flex h-11 items-center">
+      <main className="flex flex-col gap-2 px-4 pt-3 pb-25 lg:grid lg:grid-cols-2 lg:gap-3 lg:px-0 lg:pt-0">
+        <header className="flex h-11 items-center lg:col-span-2 lg:h-16">
           <BackLink href="/runs">{t("detail.back")}</BackLink>
         </header>
 
-        <section className="flex flex-col gap-3.5 rounded bg-white p-4">
+        <section className="flex flex-col gap-3.5 rounded bg-white p-4 lg:row-span-2 lg:gap-6 lg:p-7">
           <div className="flex items-start justify-between">
             <div className="flex flex-col gap-0.5 text-xs">
               <span>{weekday(run.date)}</span>
@@ -52,7 +52,7 @@ export default async function RunDetailPage({ params }: PageProps<"/runs/[id]">)
             </span>
             <span className="flex items-end gap-1.5">
               {/* Silkscreen digits are ~0.8em wide: shrink 5-character distances so they fit. */}
-              <span className={`font-pixel leading-[0.85] font-bold ${km.length > 4 ? "text-[72px]" : "text-[88px]"}`}>
+              <span className={`font-pixel leading-[0.85] font-bold ${km.length > 4 ? "text-[72px] lg:text-[120px]" : "text-[88px] lg:text-[140px]"}`}>
                 <CountUp value={run.km} decimals={2} delay={50} />
               </span>
               <span className="text-[13px]">{t("common.km")}</span>
@@ -62,21 +62,21 @@ export default async function RunDetailPage({ params }: PageProps<"/runs/[id]">)
             {facts.map(([label, value]) => (
               <div key={label} className="flex flex-col gap-0.5">
                 <dt className="text-[11px] text-muted">{label}</dt>
-                <dd className="text-sm">{value}</dd>
+                <dd className="text-sm lg:text-lg">{value}</dd>
               </div>
             ))}
           </dl>
         </section>
 
         {pr === "fiveK" && (
-          <section aria-labelledby="pr-title" className="overflow-hidden rounded">
+          <section aria-labelledby="pr-title" className="flex flex-col overflow-hidden rounded">
             <div className="perf bg-white" />
-            <div className="flex items-center gap-3.5 bg-aqua px-4 py-3.5">
+            <div className="flex items-center gap-3.5 bg-aqua px-4 py-3.5 lg:flex-1 lg:px-6">
               <div className="flex flex-1 flex-col gap-1 text-[11px]">
                 <h2 id="pr-title" className="uppercase">
                   {t("detail.new5k")}
                 </h2>
-                <span className="font-pixel text-2xl leading-none font-bold">{formatDuration(records.fiveK.seconds)}</span>
+                <span className="font-pixel text-2xl leading-none font-bold lg:text-5xl">{formatDuration(records.fiveK.seconds)}</span>
                 <span>{t("detail.fasterBy", { seconds: records.fiveK.improvedBy })}</span>
               </div>
               <div className="barcode h-11 w-[84px]" aria-hidden="true" />
@@ -85,11 +85,11 @@ export default async function RunDetailPage({ params }: PageProps<"/runs/[id]">)
         )}
 
         {run.note && (
-          <section aria-labelledby="note-title" className="flex flex-col gap-1.5 rounded bg-white px-4 py-3.5">
+          <section aria-labelledby="note-title" className="flex flex-col gap-1.5 rounded bg-white px-4 py-3.5 lg:gap-2.5 lg:px-6 lg:py-5">
             <h2 id="note-title" className="text-[11px] text-muted">
               {t("detail.note")}
             </h2>
-            <p className="text-[13px] leading-relaxed">{run.note}</p>
+            <p className="text-[13px] leading-relaxed lg:text-[15px]">{run.note}</p>
           </section>
         )}
       </main>

@@ -20,7 +20,7 @@ export function ArrowButton({ href, children }: Props) {
   );
 }
 
-/** Bar pinned to the bottom of the screen for the main action. */
+/** Bar pinned to the bottom of the screen (or of the panel / content column, see layout) for the main action. */
 export function ActionBar({ children }: { children: React.ReactNode }) {
-  return <div className="fixed inset-x-0 bottom-0 mx-auto flex max-w-[430px] gap-2 bg-white px-4 pt-3 pb-[18px]">{children}</div>;
+  return <div className="fixed inset-x-0 bottom-0 mx-auto flex max-w-[430px] gap-2 bg-white px-4 pt-3 pb-[18px] in-[.panel]:max-w-none lg:max-w-none lg:bg-transparent lg:px-0 lg:in-[.panel]:bg-white lg:in-[.panel]:px-4">{children}</div>;
 }

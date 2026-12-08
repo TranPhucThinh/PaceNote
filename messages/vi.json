@@ -15,7 +15,8 @@
     "dateLine": "{weekday} · {date}",
     "raceTarget": "mục tiêu {target} · cần {pace}/km",
     "decrease": "Giảm",
-    "increase": "Tăng"
+    "increase": "Tăng",
+    "close": "đóng"
   },
   "nav": {
     "label": "Điều hướng chính",
@@ -57,7 +58,8 @@
     "headline": "Chạy xong.\nGhi lại.\nGiữ đúng pace.",
     "intro": "Nhật ký chạy bộ của riêng bạn: nhập buổi chạy trong vài giây, xem km, pace và kỷ lục theo thời gian.",
     "google": "Đăng nhập bằng Google",
-    "allowedOnly": "Chỉ tài khoản đã được cấp quyền mới vào được."
+    "allowedOnly": "Chỉ tài khoản đã được cấp quyền mới vào được.",
+    "title": "Đăng nhập để tiếp tục"
   },
   "overview": {
     "thisWeek": "tuần này",
@@ -68,7 +70,8 @@
     "goals": "Mục tiêu",
     "raceLine": "giải sắp tới · {date}",
     "recent": "gần đây",
-    "toLog": "nhật ký →"
+    "toLog": "nhật ký →",
+    "title": "Tổng quan"
   },
   "goal": {
     "title": "{target} {unit} / {period}",
@@ -89,7 +92,17 @@
     "filterLabel": "Lọc theo loại",
     "all": "Tất cả",
     "weekTitle": "tuần {week} · {start}–{end}",
-    "weekTotal": "{km} km · {count} buổi"
+    "weekTotal": "{km} km · {count} buổi",
+    "col": {
+      "date": "ngày",
+      "type": "loại",
+      "km": "km",
+      "time": "thời gian",
+      "pace": "pace",
+      "effort": "độ mệt",
+      "mood": "cảm nhận",
+      "record": "kỷ lục"
+    }
   },
   "stats": {
     "title": "Thống kê",
@@ -145,7 +158,8 @@
     "tracking": "Mục tiêu đang theo dõi",
     "off": "đang tắt · {sub}",
     "turnOff": "Tắt mục tiêu {title}",
-    "turnOn": "Bật mục tiêu {title}"
+    "turnOn": "Bật mục tiêu {title}",
+    "pastTitle": "giải đã chạy"
   },
   "form": {
     "cancel": "huỷ",

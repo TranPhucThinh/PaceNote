@@ -74,6 +74,11 @@ body {
     transform: translateY(100%);
   }
 }
+@keyframes panel-in {
+  from {
+    transform: translateX(100%);
+  }
+}
 @keyframes fade {
   from {
     opacity: 0;
@@ -104,8 +109,12 @@ body {
   dialog[open] {
     animation: sheet-up 0.28s cubic-bezier(0.2, 0.7, 0.2, 1);
   }
-  dialog[open]::backdrop {
+  dialog[open]::backdrop,
+  .panel-backdrop {
     animation: fade 0.28s ease-out;
+  }
+  .panel {
+    animation: panel-in 0.28s cubic-bezier(0.2, 0.7, 0.2, 1);
   }
 
   /* Press feedback on every button and link. */
