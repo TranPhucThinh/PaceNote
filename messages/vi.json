@@ -1,0 +1,233 @@
+{
+  "meta": {
+    "title": "PaceNote",
+    "description": "Nhật ký chạy bộ cá nhân"
+  },
+  "common": {
+    "brand": "PACENOTE",
+    "version": "v0.1",
+    "km": "km",
+    "perKm": "/km",
+    "pace": "{pace}/km",
+    "weeks": "{count} tuần",
+    "daysLeft": "ngày nữa",
+    "settings": "Cài đặt",
+    "dateLine": "{weekday} · {date}",
+    "raceTarget": "mục tiêu {target} · cần {pace}/km",
+    "decrease": "Giảm",
+    "increase": "Tăng"
+  },
+  "nav": {
+    "label": "Điều hướng chính",
+    "home": "tổng quan",
+    "runs": "nhật ký",
+    "add": "thêm",
+    "addLabel": "Thêm buổi chạy",
+    "stats": "thống kê",
+    "goals": "mục tiêu"
+  },
+  "runType": {
+    "easy": "Chạy nhẹ",
+    "tempo": "Tempo",
+    "interval": "Biến tốc",
+    "long": "Chạy dài",
+    "race": "Thi đấu",
+    "other": "Khác"
+  },
+  "mood": {
+    "bad": "Tệ",
+    "tired": "Mệt",
+    "ok": "Ổn",
+    "good": "Tốt",
+    "great": "Tuyệt"
+  },
+  "pr": {
+    "fiveK": "kỷ lục 5K",
+    "longest": "dài nhất"
+  },
+  "time": {
+    "h": "Giờ",
+    "m": "Phút",
+    "s": "Giây"
+  },
+  "login": {
+    "kicker": "ngày 1 / mọi buổi chạy",
+    "posterTop": "PACE",
+    "posterBottom": "NOTE",
+    "headline": "Chạy xong.\nGhi lại.\nGiữ đúng pace.",
+    "intro": "Nhật ký chạy bộ của riêng bạn: nhập buổi chạy trong vài giây, xem km, pace và kỷ lục theo thời gian.",
+    "google": "Đăng nhập bằng Google",
+    "allowedOnly": "Chỉ tài khoản đã được cấp quyền mới vào được."
+  },
+  "overview": {
+    "thisWeek": "tuần này",
+    "weekLine": "tuần {week} · ngày {day} / 7",
+    "runs": "Số buổi",
+    "avgPace": "Pace TB",
+    "streak": "Chuỗi",
+    "goals": "Mục tiêu",
+    "raceLine": "giải sắp tới · {date}",
+    "recent": "gần đây",
+    "toLog": "nhật ký →"
+  },
+  "goal": {
+    "title": "{target} {unit} / {period}",
+    "progress": "{current} / {target} {unit} · {pct}%",
+    "unit": {
+      "km": "km",
+      "runs": "buổi"
+    },
+    "period": {
+      "week": "tuần",
+      "month": "tháng",
+      "year": "năm"
+    }
+  },
+  "log": {
+    "title": "Nhật ký",
+    "month": "tháng {month}/{year}",
+    "filterLabel": "Lọc theo loại",
+    "all": "Tất cả",
+    "weekTitle": "tuần {week} · {start}–{end}",
+    "weekTotal": "{km} km · {count} buổi"
+  },
+  "stats": {
+    "title": "Thống kê",
+    "viewBy": "Xem theo",
+    "byWeek": "theo tuần",
+    "byMonth": "theo tháng",
+    "kmPerWeek": "Km mỗi tuần",
+    "kmPerMonth": "Km mỗi tháng",
+    "totalWeeks": "{km} km · {count} tuần",
+    "totalMonths": "{km} km · {count} tháng",
+    "chartWeekLabel": "Biểu đồ km mỗi tuần trong 12 tuần gần nhất",
+    "chartMonthLabel": "Biểu đồ km mỗi tháng trong 6 tháng gần nhất",
+    "now": "nay",
+    "monthShort": "T{month}",
+    "avgPace": "Pace trung bình",
+    "twelveWeeks": "12 tuần",
+    "paceFaster": "/km · nhanh hơn {seconds} giây so với 12 tuần trước",
+    "paceChartLabel": "Pace trung bình nhanh dần từ 5:52 xuống 5:27 mỗi km; đường càng lên cao là càng nhanh",
+    "calendar": "Lịch chạy · {month}",
+    "runDays": "{count} ngày",
+    "dow": {
+      "mon": "T2",
+      "tue": "T3",
+      "wed": "T4",
+      "thu": "T5",
+      "fri": "T6",
+      "sat": "T7",
+      "sun": "CN"
+    },
+    "dayKm": "{date}: {km} km",
+    "lessKm": "ít km",
+    "moreKm": "nhiều km",
+    "records": "Kỷ lục cá nhân",
+    "autoUpdate": "tự cập nhật",
+    "rec5k": "Nhanh nhất 5 km",
+    "rec10k": "Nhanh nhất 10 km",
+    "rec21k": "Nhanh nhất 21,1 km",
+    "rec42k": "Nhanh nhất 42,2 km",
+    "recLongest": "Buổi dài nhất",
+    "recBestWeek": "Tuần nhiều km nhất",
+    "notYet": "chưa đủ cự ly",
+    "kmOn": "km · {date}",
+    "kmWeek": "km · tuần {week}"
+  },
+  "goals": {
+    "title": "Mục tiêu",
+    "add": "thêm",
+    "nextRace": "giải sắp tới",
+    "raceMeta": "{weekday} · {date} · {km} km",
+    "reached": "ĐẠT",
+    "missed": "CHƯA ĐẠT",
+    "pastRace": "{name} · {date}",
+    "tracking": "Mục tiêu đang theo dõi",
+    "off": "đang tắt · {sub}",
+    "turnOff": "Tắt mục tiêu {title}",
+    "turnOn": "Bật mục tiêu {title}"
+  },
+  "form": {
+    "cancel": "huỷ",
+    "addTitle": "Thêm buổi chạy",
+    "editTitle": "Sửa buổi chạy",
+    "autoPace": "pace tự tính",
+    "enterKmTime": "nhập km và thời gian",
+    "date": "Ngày chạy",
+    "distance": "Quãng đường (km)",
+    "time": "Thời gian",
+    "type": "Loại buổi chạy",
+    "effort": "Độ mệt · 1 nhẹ → 10 kiệt sức",
+    "mood": "Cảm nhận",
+    "note": "Ghi chú",
+    "notePlaceholder": "trời mát, chân hơi nặng…",
+    "save": "Lưu buổi chạy"
+  },
+  "detail": {
+    "back": "nhật ký",
+    "recordBadge": "KỶ LỤC",
+    "time": "Thời gian",
+    "pace": "Pace",
+    "effort": "Độ mệt",
+    "effortValue": "{effort}/10",
+    "mood": "Cảm nhận",
+    "new5k": "kỷ lục 5K mới",
+    "fasterBy": "nhanh hơn kỷ lục cũ {seconds} giây",
+    "note": "Ghi chú",
+    "edit": "Sửa",
+    "delete": "Xoá",
+    "confirmTitle": "Xoá buổi chạy này?",
+    "confirmText": "Buổi {type} {km} km ngày {date} sẽ bị xoá vĩnh viễn.",
+    "recalc": "Kỷ lục sẽ được tính lại.",
+    "confirmDelete": "Xoá buổi chạy",
+    "cancel": "Huỷ"
+  },
+  "newGoal": {
+    "back": "mục tiêu",
+    "title": "Thêm mới",
+    "what": "Loại cần thêm",
+    "goal": "mục tiêu",
+    "race": "giải chạy",
+    "preview": "xem trước",
+    "soFar": "{period} này đã {current} {unit} · {pct}%",
+    "measure": "Đo bằng",
+    "kind": {
+      "km": "Số km",
+      "runs": "Số buổi"
+    },
+    "period": "Chu kỳ",
+    "periodName": {
+      "week": "Tuần",
+      "month": "Tháng",
+      "year": "Năm"
+    },
+    "target": "Con số mục tiêu",
+    "suggest": "gợi ý",
+    "raceNamePlaceholder": "Tên giải",
+    "paceNeeded": "pace cần {pace}/km",
+    "enterTime": "nhập thời gian mong muốn",
+    "raceName": "Tên giải",
+    "raceDate": "Ngày thi đấu",
+    "distance": "Cự ly",
+    "targetTime": "Thời gian mong muốn (giờ : phút : giây)",
+    "saveGoal": "Lưu mục tiêu",
+    "saveRace": "Lưu giải chạy"
+  },
+  "settings": {
+    "back": "tổng quan",
+    "title": "Cài đặt",
+    "photo": "ảnh",
+    "namePlaceholder": "[Tên của bạn]",
+    "emailPlaceholder": "google · [email của bạn]",
+    "streakTitle": "Chuỗi tuần",
+    "minRuns": "Số buổi tối thiểu / tuần",
+    "minRunsHelp": "Tuần chạy đủ số buổi này thì được tính vào chuỗi.",
+    "streakNote": "Với mức {min} buổi/tuần, chuỗi hiện tại là {streak} tuần (12 tuần gần nhất).",
+    "export": "Xuất dữ liệu (CSV)",
+    "exportHelp": "sao lưu mọi buổi chạy, mở bằng Excel",
+    "install": "Cài lên điện thoại",
+    "installHelp": "trong trình duyệt, chọn “Thêm vào màn hình chính” để mở như một app",
+    "logout": "Đăng xuất",
+    "footer": "PACENOTE · V0.1"
+  }
+}

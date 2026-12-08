@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+@theme {
+  --color-page: #e8e8e6;
+  --color-ink: #111111;
+  --color-muted: #6b6b67;
+  --color-soft: #4a4a47;
+  --color-faint: #8e8e89;
+  --color-line: #e4e4e0;
+  --color-dash: #d4d4d0;
+  --color-field: #cfcfca;
+  --color-chip: #f1f1ef;
+  --color-aqua: #85ced1;
+  --color-aqua-tint: #ddf1f2;
+  --color-aqua-deep: #1e7579;
+  --color-danger: #b42318;
+  --color-danger-line: #e3b9b4;
+}
+
+@theme inline {
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+  --font-pixel: var(--font-silkscreen), monospace;
+}
+
+body {
+  background: var(--color-page);
+  color: var(--color-ink);
+  font-family: var(--font-mono);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-aqua-deep);
+  outline-offset: 1px;
+}
+
+/* Perforated strip */
+@utility perf {
+  height: 6px;
+  background-image: repeating-linear-gradient(90deg, var(--color-ink) 0 1px, transparent 1px 3px);
+}
+
+@utility barcode {
+  background: repeating-linear-gradient(
+    90deg,
+    var(--color-ink) 0 2px,
+    transparent 2px 4px,
+    var(--color-ink) 4px 5px,
+    transparent 5px 8px,
+    var(--color-ink) 8px 11px,
+    transparent 11px 13px
+  );
+}
+
+/* Motion: short and subtle; skipped entirely when the phone asks for reduced motion.
+   Fill mode "backwards" so finished animations never override :active or other transforms. */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+@keyframes grow-x {
+  from {
+    transform: scaleX(0);
+  }
+}
+@keyframes grow-y {
+  from {
+    transform: scaleY(0);
+  }
+}
+@keyframes sheet-up {
+  from {
+    transform: translateY(100%);
+  }
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Cards slide up one after another when a screen opens. */
+  main > * {
+    animation: rise 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+  }
+  main > :nth-child(2) { animation-delay: 50ms; }
+  main > :nth-child(3) { animation-delay: 100ms; }
+  main > :nth-child(4) { animation-delay: 150ms; }
+  main > :nth-child(5) { animation-delay: 200ms; }
+  main > :nth-child(n + 6) { animation-delay: 250ms; }
+
+  /* Progress segments and chart bars fill in; the delay is set per item inline. */
+  .anim-grow-x {
+    transform-origin: left;
+    animation: grow-x 0.35s ease-out backwards;
+  }
+  .anim-grow-y {
+    transform-origin: bottom;
+    animation: grow-y 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+  }
+
+  dialog[open] {
+    animation: sheet-up 0.28s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  dialog[open]::backdrop {
+    animation: fade 0.28s ease-out;
+  }
+
+  /* Press feedback on every button and link. */
+  button,
+  a {
+    transition:
+      transform 0.12s ease-out,
+      background-color 0.15s,
+      color 0.15s,
+      border-color 0.15s;
+  }
+  button:active,
+  a:active {
+    transform: scale(0.97);
+  }
+}
